@@ -21,5 +21,5 @@ BFS (Breadth-first search)
 Arrays, Linked Lists, Stacks, and Queues.
 vector
 
-my contanst follow by  
-- [](https://www.w3schools.com/dsa/)
+my content follow by  
+- [w3schools](https://www.w3schools.com/dsa/)

@@ -2,12 +2,14 @@
 
 ## outline : data structures and algorithms (DSA)
 
-sorting algorithms
-bubble sort
-insertion sort
-selection sort
-merge sort 
-quick sort
+### algorithms 
+#### sorting algorithms
+
+- bubble sort
+- insertion sort
+- selection sort
+- merge sort 
+- quick sort
 
 searching algorithms
 
@@ -19,3 +21,5 @@ BFS (Breadth-first search)
 Arrays, Linked Lists, Stacks, and Queues.
 vector
 
+my contanst follow by  
+- [](https://www.w3schools.com/dsa/)

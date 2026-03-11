@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-void swap(int a,int b);
+void swap(int *a,int *b);
 
 int main() {
     // input part 
@@ -21,9 +21,9 @@ int main() {
     return 0;
 }
 
-void swap(int a,int b){
-    int u = a;
-    a = b;
-    b = u; 
+void swap(int *a,int *b){
+    int u = *a;
+    *a = *b;
+    *b = u; 
 } 
     
